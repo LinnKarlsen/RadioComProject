@@ -1,0 +1,43 @@
+
+Multi-antenna technologies in Massive MIMO
+A combinations of three fundamental multi-antenna techniques are harnessed in 
+Massive MIMO to increase performance: beamforming, null forming and spatial 
+multiplexing. These techniques can be applied to both downlink and uplink, and 
+work either as main tools for achieving desired performance, or as further 
+performance boosters.
+Beamforming
+Beamforming is a key technique which increases signal quality by spatially 
+focusing power, amplifying transmitted and received signals in some directions 
+more than others. A common goal with this technique is to achieve a high 
+beamforming gain in the direction of a device of interest, improving link 
+quality in terms of signal-to-interference-and-noise-ratio (SINR). Improving 
+link quality ultimately contributes to improved network coverage, increased 
+capacity, and better user throughput.
+Spatial multiplexing (MIMO)
+Spatial multiplexing is when several data streams are multiplexed on the same 
+time-frequency symbol. These layers can either be sent to the same device, 
+called single-user MIMO, or split to different devices, known as multi-user 
+MIMO. In both of its forms this technique can improve spectral efficiency, 
+with resulting benefits in user throughput and network capacity.
+Single-user MIMO
+Single-user MIMO is a central component of Massive MIMO. Here, increased 
+throughput is achieved by transmitting multiple data streams from an array to 
+a single user. High signal levels are a prerequisite for the best results here, 
+and advanced beamforming techniques help create these conditions to be 
+exploited by single-user MIMO.
+Multi-user MIMO
+In multi-user MIMO, multiple layers are transmitted to different users across 
+the same frequency resource, increasing network capacity. This technique 
+improves performance at high traffic loads. In order for this to function 
+however, the system needs to find two or more users that need to transmit or 
+receive data at the same time.
+Null forming
+A performance booster for beamforming that lowers the beam gain in certain 
+directions or reduces it entirely. By intentionally designing the beam shape 
+to have nulls or lower gain in the directions of user equipment that is not 
+the desired target, signal interference can be reduced.
+Broad beamforming technology in 5G Massive MIMO
+This paper explores Ericsson’s innovative dual-polarized beamforming technique. 
+This broad beamforming technology designs radiation patterns to match almost 
+any cell shape of interest, creating broad beams which maximize power 
+utilization.

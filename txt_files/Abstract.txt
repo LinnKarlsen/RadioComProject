@@ -1,0 +1,13 @@
+This paper presents a design and implementation
+of a communication system utilizing Direct-Sequence Spread
+Spectrum(DSSS) and Binary Phase Shift Keying (BPSK), implemented
+on ADALM-Pluto Software Defined Radio (SDR)
+operating in the license-exempt 868MHzband. The system is
+engineered for high-reliability and mid-range IoT-like text
+message distribution. Key design features include a DSSS technique,
+a convolutional encoder for Forward Error Correction
+(FEC),and an m-sequence synchronization preamble. Frequency
+synchronization is ensured by multi-stage algorithm. System
+functionality is demonstrated by measuring Signal-to-Noise Ratio
+(SNR), Bit Error Rate (BER) and other metrics up to 100m
+distance in different radio channels.
